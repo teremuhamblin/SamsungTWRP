@@ -293,7 +293,7 @@ SPDX-License-Identifier: Apache-2.0
 
 <div align="center">
 
-⭐ **Un petit star si ce projet vous aide !** ⭐
+⭐ **Un *Star* si ce projet vous aide !** ⭐
 
 Fait avec ❤️ et ☕ pour la communauté Android
 
