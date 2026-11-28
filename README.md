@@ -4,16 +4,20 @@
 
 **Device tree TWRP moderne, propre et prêt pour la production** 🚀
 
-![Device](https://img.shields.io/badge/Device-Galaxy%20A7%202018-7C3AED?style=for-the-badge&logo=samsung&logoColor=white)
-![SoC](https://img.shields.io/badge/SoC-Exynos%207885-06B6D4?style=for-the-badge)
-![Arch](https://img.shields.io/badge/Arch-arm64-10B981?style=for-the-badge)
-![TWRP](https://img.shields.io/badge/TWRP-12.1-F59E0B?style=for-the-badge)
+![Device](https://img.shields.io/badge/Device-Galaxy%20A7%202018-EF4444?style=for-the-badge&logo=samsung&logoColor=white)
+![SoC](https://img.shields.io/badge/SoC-Exynos%207885-EF4444?style=for-the-badge)
+![Arch](https://img.shields.io/badge/Arch-arm64-EF4444?style=for-the-badge)
+![TWRP](https://img.shields.io/badge/TWRP-12.1-EF4444?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-Apache%202.0-EF4444?style=for-the-badge)
+
+---
 
 ![Stars](https://img.shields.io/github/stars/<votre-compte>/SamsungTWRP?style=flat-square&color=facc15)
 ![Forks](https://img.shields.io/github/forks/<votre-compte>/SamsungTWRP?style=flat-square&color=38bdf8)
 ![Issues](https://img.shields.io/github/issues/<votre-compte>/SamsungTWRP?style=flat-square&color=fb7185)
 ![Last commit](https://img.shields.io/github/last-commit/<votre-compte>/SamsungTWRP?style=flat-square&color=a78bfa)
+
+---
 
 [✨ Aperçu](#-aperçu) · [🧭 Sommaire](#-sommaire) · [🛠️ Build](#️-compilation) · [⚡ Flash](#-installation) · [🐞 Bugs](#-problèmes-connus) · [🤝 Contribuer](#-contribuer)
 
